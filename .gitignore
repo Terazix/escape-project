@@ -1,0 +1,48 @@
+﻿# === Unreal Engine ===
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/DerivedDataCache/
+
+# === Plugins ===
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# === IDE / Tools ===
+.vs/
+.vscode/
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# === Compiled / Binary ===
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.ipa
+*.obj
+*.o
+*.pch
+*.gch
+*.lib
+*.a
+*.la
+*.lo
+*.slo
+*.mod
+
+# === Logs / OS ===
+*.log
+.DS_Store
+Thumbs.db
+
+# === Optional source art (if not shared) ===
+# SourceArt/**   (décommente seulement si vous ne le partagez pas)
